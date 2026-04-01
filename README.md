@@ -25,4 +25,7 @@ Une petite application web personnelle pour gérer les tâches, créée pour Man
 - Supprimer une tâche
 - Afficher la liste des tâches
 
-Les tâches sont stockées dans un fichier `tasks.json`.
+Les tâches sont stockées dans un fichier `tasks.json`. C'est à dire que j'utilise le localstorage (Le stockage du navigateur) pour stocker les les tâches. Autrement dit ces tâches sont stockées localement dans le navigateur.
+
+
+
